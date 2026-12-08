@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T04:44:47.385Z",
+  "updatedAt": "2026-12-08T04:50:23.165Z",
   "synced": true,
-  "cursor": 67573550,
-  "head": 67573550,
+  "cursor": 67575228,
+  "head": 67575228,
   "holders": 321,
   "holdersAboveMin": 133,
   "feesCollected": 0.6076540610913345,

@@ -1,9 +1,9 @@
 {
   "source": "https://www.stockify.finance/indices/0xa0cb7a7a4beb0b4bb819637a961c1dfe9bee3507",
-  "at": "2026-12-26T05:00:40.502Z",
+  "at": "2026-12-26T05:06:24.783Z",
   "paidToHoldersUsd": 851,
   "paidToHolders": 0.5469,
-  "feesCollectedUsd": 945,
+  "feesCollectedUsd": 946,
   "feesCollected": 0.6077,
   "rewardSymbol": "WETH",
   "roundsPaid": 82,

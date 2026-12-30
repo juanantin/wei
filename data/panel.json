@@ -1,6 +1,6 @@
 {
   "source": "https://www.stockify.finance/indices/0xa0cb7a7a4beb0b4bb819637a961c1dfe9bee3507",
-  "at": "2026-12-30T07:17:23.958Z",
+  "at": "2026-12-30T07:23:04.425Z",
   "paidToHoldersUsd": 859,
   "paidToHolders": 0.5469,
   "feesCollectedUsd": 955,
@@ -15,7 +15,7 @@
   "lastPayout": {
     "amount": 0.0108,
     "holders": 134,
-    "agoValue": 47,
+    "agoValue": 48,
     "agoUnit": "d"
   }
 }
